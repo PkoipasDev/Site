@@ -49,6 +49,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pkoipas.fr/multiplions-confidentialite.html"/>
   </url>
   <url>
+    <loc>https://www.pkoipas.fr/multijouons.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pkoipas.fr/multijouons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pkoipas.fr/en/multijouons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pkoipas.fr/multijouons.html"/>
+  </url>
+  <url>
+    <loc>https://www.pkoipas.fr/en/multijouons.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pkoipas.fr/multijouons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pkoipas.fr/en/multijouons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pkoipas.fr/multijouons.html"/>
+  </url>
+  <url>
+    <loc>https://www.pkoipas.fr/multijouons-confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pkoipas.fr/multijouons-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pkoipas.fr/en/multijouons-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pkoipas.fr/multijouons-confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://www.pkoipas.fr/en/multijouons-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pkoipas.fr/multijouons-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pkoipas.fr/en/multijouons-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pkoipas.fr/multijouons-confidentialite.html"/>
+  </url>
+  <url>
     <loc>https://www.pkoipas.fr/contact.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.pkoipas.fr/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.pkoipas.fr/en/contact.html"/>
